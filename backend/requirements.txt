@@ -1,0 +1,9 @@
+fastapi==0.111.1
+uvicorn[standard]==0.23.2
+python-multipart==0.0.6
+requests==2.32.0
+python-dotenv==1.0.1
+PyMuPDF==1.23.6
+faiss-cpu==1.7.4
+firebase-admin==6.1.0
+numpy==1.26.0
